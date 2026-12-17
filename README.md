@@ -20,6 +20,7 @@ We follow the [Rust Code of Conduct](https://www.rust-lang.org/policies/code-of-
 - Tauseef ([@tauseefk](https://github.com/tauseefk))
 - Mikayla ([@mikayla-maki](https://github.com/mikayla-maki))
 - Rain ([@sunshowers](https://github.com/sunshowers))
+- Manish ([@Manishearth](https://github.com/Manishearth))
 - Mary ([LinkedIn](https://www.linkedin.com/in/maryluna/))
 - Esther ([LinkedIn](https://fr.linkedin.com/in/esther-kim-trapadoux))
 
