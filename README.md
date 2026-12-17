@@ -2,7 +2,7 @@
 
 A monthly Rust meetup in the Bay Area. Run by volunteers.
 
-**Next meetup:** Jan 21. Landing page coming soon.
+**Next meetup:** Jan 20. Landing page coming soon. We need your help planning it!
 
 **Upcoming meetups: [luma.com/bayarearust](https://luma.com/bayarearust)**
 
