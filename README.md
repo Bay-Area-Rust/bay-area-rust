@@ -2,6 +2,10 @@
 
 A monthly Rust meetup in the Bay Area. Run by volunteers.
 
+**Next meetup:** Jan 21. Landing page coming soon.
+
+**Upcoming meetups: [luma.com/bayarearust](https://luma.com/bayarearust)**
+
 ## About
 
 We started this group in February 2026 to offer the East Bay and SF Rust communities a regular opportunity to meet up. Now we meet once a month, mostly in SF, at whichever company is kind enough to host us.
