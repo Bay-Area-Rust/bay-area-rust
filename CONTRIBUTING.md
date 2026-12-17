@@ -32,4 +32,4 @@ Small jobs that make a big difference on the night:
 
 Ping an organizer on [Discord](https://discord.gg/e2UrCSm4vH).
 
-Organizers: Yerke, Tauseef, Mikayla, Rain, Mary, and Esther
+Organizers: Yerke, Tauseef, Mikayla, Rain, Manish, Mary, and Esther
