@@ -31,15 +31,15 @@ Please send any special AV requests a week ahead of time so we can help accommod
 
 ## Want to speak?
 
-[Propose a talk](https://github.com/Bay-Area-Rust/.github/issues/new?template=talk-idea.md). Rough ideas welcome.
+[Propose a talk](https://github.com/Bay-Area-Rust/bay-area-rust/issues/new?template=talk-idea.md). Rough ideas welcome.
 
 ## Want to help?
 
-Host, sponsor, or lend a hand on the night. See [CONTRIBUTING.md](https://github.com/Bay-Area-Rust/.github/blob/main/CONTRIBUTING.md).
+Host, sponsor, or lend a hand on the night. See [CONTRIBUTING.md](https://github.com/Bay-Area-Rust/bay-area-rust/blob/main/CONTRIBUTING.md).
 
 ## Want to hear about something?
 
-[Open an issue](https://github.com/Bay-Area-Rust/.github/issues/new). Tell us the topic, and who should give it if you know. We'll go find them.
+[Open an issue](https://github.com/Bay-Area-Rust/bay-area-rust/issues/new). Tell us the topic, and who should give it if you know. We'll go find them.
 
 ## Links
 
